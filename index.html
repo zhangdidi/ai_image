@@ -405,7 +405,7 @@
      * Create one at: https://dashboard.stripe.com/payment-links
      * Paste your link below to replace the placeholder.
      */
-    const STRIPE_PAYMENT_LINK = 'https://buy.stripe.com/YOUR_PAYMENT_LINK_HERE';
+    const STRIPE_PAYMENT_LINK = import.meta.env.STRIPE_PAYMENT_LINK;
 
     // Apply Stripe link on load
     document.addEventListener('DOMContentLoaded', () => {
